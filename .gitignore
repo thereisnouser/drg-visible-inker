@@ -1,0 +1,25 @@
+# Private documentation and extracted game assets
+/.internal/
+/docs/
+/research/
+/tools/
+/build/
+/release/
+*.pak
+*.uasset
+*.uexp
+*.ubulk
+
+# Unreal generated files
+**/Saved/
+**/Intermediate/
+**/DerivedDataCache/
+**/Binaries/
+**/.vs/
+
+# Python and local settings
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.*
