@@ -5,7 +5,7 @@
 | Name | Visible Inker |
 | Summary | Makes Kadoc Inkers easier to spot with a smooth, animated rainbow glow. |
 | Version | 1.0.0 |
-| Tested game build | Latest Season 7 build available at the time of testing (December 2026) |
+| Tested game build | Latest Season 7 update (December 2026) |
 | Logo | icon.png (landscape cover) |
 | Archive | release/VisibleInker-v1.0.0.zip |
 | Description | modio/README.md |
