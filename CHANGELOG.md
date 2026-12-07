@@ -11,7 +11,7 @@
 
 ### Notes
 
-- Tested in the sandbox on the latest Deep Rock Galactic Season 7 build available at the time of testing (December 2026).
+- Tested on the latest Deep Rock Galactic Season 7 update (December 2026).
 
 ## 0.1.0-dev
 
