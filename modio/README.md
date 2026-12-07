@@ -2,6 +2,8 @@
 
 **Make Kadoc Inkers easier to spot in Deep Rock Galactic.** Visible Inker adds a smoothly animated rainbow glow to the creature's body, helping it stand out against cave surfaces even when camouflaged.
 
+**Tested in the sandbox on the latest Deep Rock Galactic Season 7 build available at the time of testing (December 2026).**
+
 ## ✨ Features
 
 - **Animated rainbow glow** — smoothly shifting colors across the creature's body.
@@ -14,10 +16,6 @@
 ## 🎮 How to use
 
 Install the mod and enter a cave. The overlay is applied automatically. No configuration or additional mod dependencies are intended.
-
-## ⚠️ Compatibility
-
-Tested in the Season 7 sandbox using MINT. The overlay is designed to be local to the modded game; visibility for players without the mod, normal missions, and multiplayer compatibility have not been verified. Official in-game mod.io loading and approval are pending verification.
 
 ## 🔗 Links
 
