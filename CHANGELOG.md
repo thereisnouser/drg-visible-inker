@@ -10,7 +10,10 @@
 - Collision-free visual overlay with shadow casting disabled.
 
 ### Notes
-- Visually tested in the Season 7 sandbox using MINT.
+
+- Tested in the sandbox on the latest Deep Rock Galactic Season 7 build available at the time of testing (December 2026).
+
+
 - Regular missions, multiplayer and official mod.io approval remain unverified.
 
 ## 0.1.0-dev
