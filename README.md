@@ -1,5 +1,7 @@
 # DRG Visible Inker
 
+<img src="icon.png" alt="Visible Inker" width="640" />
+
 **Make Kadoc Inkers easier to spot in Deep Rock Galactic.** Visible Inker adds a smoothly animated rainbow glow to the creature's body, helping it stand out against cave surfaces.
 
 **Tested on the latest Deep Rock Galactic Season 7 update (December 2026).**
