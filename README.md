@@ -21,9 +21,13 @@ Install the mod and enter a cave. The rainbow overlay is applied automatically w
 
 ## 📦 Installation
 
-### Mod manager
+### mod.io
 
-1. Download the `VisibleInker-v1.0.0.zip` asset from [GitHub Releases](https://github.com/thereisnouser/drg-visible-inker/releases) once published. Do not download the automatically generated source-code archive.
+Visit [Visible Inker on mod.io](https://mod.io/g/drg/m/visible-inker) for the official mod listing.
+
+### MINT
+
+1. Download the `VisibleInker-v1.0.0.zip` asset from [GitHub Releases](https://github.com/thereisnouser/drg-visible-inker/releases). Do not download the automatically generated source-code archive.
 2. Open **MINT** and add the downloaded archive as a local mod.
 3. Enable Visible Inker, install the selected mods, and launch Deep Rock Galactic.
 
@@ -49,7 +53,7 @@ Original mod code is distributed under the [MIT License](LICENSE). This does not
 
 ## 🔗 Links
 
-[Releases](https://github.com/thereisnouser/drg-visible-inker/releases) · [Report an issue](https://github.com/thereisnouser/drg-visible-inker/issues) · [Changelog](CHANGELOG.md) · [mod.io description](modio/README.md)
+[Releases](https://github.com/thereisnouser/drg-visible-inker/releases) · [Report an issue](https://github.com/thereisnouser/drg-visible-inker/issues) · [Changelog](CHANGELOG.md) · [mod.io](https://mod.io/g/drg/m/visible-inker)
 
 ---
 
