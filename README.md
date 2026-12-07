@@ -45,9 +45,13 @@ python -m unittest discover -s tests -v
 
 See [shader notes](shaders/README.md) for the material prototype. Extracted game assets are not distributed.
 
+## 📄 License
+
+Original mod code is distributed under the [MIT License](LICENSE). This does not grant rights to third-party game content.
+
 ## 🔗 Links
 
-[Releases](https://github.com/thereisnouser/drg-visible-inker/releases) · [Report an issue](https://github.com/thereisnouser/drg-visible-inker/issues) · [Changelog](CHANGELOG.md)
+[Releases](https://github.com/thereisnouser/drg-visible-inker/releases) · [Report an issue](https://github.com/thereisnouser/drg-visible-inker/issues) · [Changelog](CHANGELOG.md) · [mod.io description](modio/README.md)
 
 ---
 
