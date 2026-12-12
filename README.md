@@ -4,7 +4,7 @@
 
 **Make Kadoc Inkers easier to spot in Deep Rock Galactic.** Visible Inker adds a smoothly animated rainbow glow to the creature's body, helping it stand out against cave surfaces.
 
-**Tested on the latest Deep Rock Galactic Season 7 update (December 2026).**
+**Version 1.0.1 — Stability & Reliability Update.** Basic in-game testing passed with MINT on Season 7 (December 12, 2026).
 
 ## ✨ Features
 
@@ -27,11 +27,11 @@ Visit [Visible Inker on mod.io](https://mod.io/g/drg/m/visible-inker) for the of
 
 ### MINT
 
-1. Download the `VisibleInker-v1.0.0.zip` asset from [GitHub Releases](https://github.com/thereisnouser/drg-visible-inker/releases). Do not download the automatically generated source-code archive.
+1. Download the `VisibleInker-v1.0.1.zip` asset from [GitHub Releases](https://github.com/thereisnouser/drg-visible-inker/releases). Do not download the automatically generated source-code archive.
 2. Open **MINT** and add the downloaded archive as a local mod.
 3. Enable Visible Inker, install the selected mods, and launch Deep Rock Galactic.
 
-Disable any earlier Visible Inker prototype before installing this version. To uninstall, disable or remove Visible Inker in your mod manager and reinstall the remaining selected mods with the game closed.
+Disable any earlier Visible Inker version or prototype before installing this version. To uninstall, disable or remove Visible Inker in your mod manager and reinstall the remaining selected mods with the game closed.
 
 ## 🛠️ Development
 
@@ -46,6 +46,10 @@ python -m unittest discover -s tests -v
 ```
 
 See [shader notes](shaders/README.md) for the material prototype. Extracted game assets are not distributed.
+
+## 🐛 Bug reports
+
+If you experience a crash or visual issue, please [open an issue on GitHub](https://github.com/thereisnouser/drg-visible-inker/issues) or leave a comment on mod.io. Include your mod manager and version, when the issue occurs, whether it happens with only Visible Inker enabled, and a crash log or screenshot if available.
 
 ## 📄 License
 
