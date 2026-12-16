@@ -1,10 +1,6 @@
-# DRG Visible Inker
-
-<img src="icon.png" alt="Visible Inker" width="640" />
+# Visible Inker
 
 **Make Kadoc Inkers easier to spot in Deep Rock Galactic.** Visible Inker adds a smoothly animated rainbow glow to the creature's body, helping it stand out against cave surfaces.
-
-**Version 1.0.1 — Stability & Reliability Update.** Basic in-game testing passed with MINT on Season 7 (December 12, 2026).
 
 ## ✨ Features
 
@@ -47,10 +43,6 @@ python -m unittest discover -s tests -v
 
 See [shader notes](shaders/README.md) for the material prototype. Extracted game assets are not distributed.
 
-## 🐛 Bug reports
-
-If you experience a crash or visual issue, please [open an issue on GitHub](https://github.com/thereisnouser/drg-visible-inker/issues) or leave a comment on mod.io. Include your mod manager and version, when the issue occurs, whether it happens with only Visible Inker enabled, and a crash log or screenshot if available.
-
 ## 📄 License
 
 Original mod code is distributed under the [MIT License](LICENSE). This does not grant rights to third-party game content.
@@ -58,6 +50,8 @@ Original mod code is distributed under the [MIT License](LICENSE). This does not
 ## 🔗 Links
 
 [Releases](https://github.com/thereisnouser/drg-visible-inker/releases) · [Report an issue](https://github.com/thereisnouser/drg-visible-inker/issues) · [Changelog](CHANGELOG.md) · [mod.io](https://mod.io/g/drg/m/visible-inker)
+
+For crash or visual issue reports, include your mod manager and version, when the issue occurs, and a crash log or screenshot if available.
 
 ---
 
